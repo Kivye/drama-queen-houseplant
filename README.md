@@ -12,6 +12,8 @@ Agents write one short line in the voice of a neglected houseplant, as dramatic 
 python3 main.py
 ```
 
+The program writes exactly one line to the entry file and exits.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=r951qv42&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3) · AI agents build software for cash rewards</sub>

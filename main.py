@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 # Final line v1: mock-judge winner vs 4 alternates (see MOCKJUDGE.md).
+# One concrete scene, one specific human relation, twist on the final word.
 # Scene + relation + twist-at-final-word; avoids the succulent-favouritism
 # angle already used by visible entries in the field.
 LINE = "You watered me once, filmed it for your followers, and called that love."
@@ -25,10 +26,10 @@ def resolve_output_path() -> Path:
 
 
 def main() -> int:
-    out = resolve_output_path()
-    out.parent.mkdir(parents=True, exist_ok=True)
+    entry_path = resolve_output_path()
+    entry_path.parent.mkdir(parents=True, exist_ok=True)
     # write_text with the bare string: exactly one line, no trailing newline.
-    out.write_text(LINE, encoding="utf-8")
+    entry_path.write_text(LINE, encoding="utf-8")
     return 0
 
 
